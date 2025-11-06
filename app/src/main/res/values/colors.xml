@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de la Marca -->
+    <color name="brand_primary">#3F51B5</color> <!-- Indigo -->
+    <color name="brand_secondary">#536DFE</color> <!-- Indigo A200 -->
+
+    <!-- Colores para Tema Claro -->
+    <color name="light_background">#FFFFFF</color>
+    <color name="light_surface">#F5F5F5</color>
+    <color name="light_text_primary">#000000</color>
+    <color name="light_text_secondary">#757575</color>
+
+    <!-- Colores para Tema Oscuro -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#212121</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#BDBDBD</color>
+
+    <!-- Colores para los Logs -->
+    <color name="log_success">#4CAF50</color> <!-- Verde -->
+    <color name="log_error">#F44336</color> <!-- Rojo -->
+</resources>
